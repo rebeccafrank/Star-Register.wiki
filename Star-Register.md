@@ -1,0 +1,2 @@
+Name a star in the Official International Star Registry! Buy a star online and collect personalised and official certificates, star maps, photo book and Celestia software by placing an order.
+[Name a Star](https://starregister.org/)
